@@ -2,4 +2,4 @@
 
 ![GitHub stats](https://github-readme-stats-fast.vercel.app/api?username=ca-9&show_icons=true&theme=github_dark)
 
-[![Gist Card](https://github-readme-stats-fast.vercel.app/api/gist?id=1345eef09799d4e6ac4c9cce08805875)](https://gist.github.com/pranesh-2005/1345eef09799d4e6ac4c9cce08805875/)
+[![Readme Card](https://github-readme-stats-fast.vercel.app/api/pin?username=ca-9&repo=github-readme-stats)](https://github.com/ca-9/github-readme-stats)
